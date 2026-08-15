@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TextSubstitute</string>
+    <string name="accessibility_service_description">Expands shortcut text into predefined paragraphs as you type in any app.</string>
+    <string name="enable_accessibility">Enable accessibility service</string>
+    <string name="accessibility_enabled">Accessibility service is enabled</string>
+    <string name="accessibility_disabled">Accessibility service is disabled — expansion will not work</string>
+    <string name="add_snippet">Add snippet</string>
+    <string name="edit_snippet">Edit snippet</string>
+    <string name="trigger_hint">Trigger (e.g. !email)</string>
+    <string name="expansion_hint">Expansion text (unlimited length)</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="empty_snippets">No snippets yet. Tap + to add one.</string>
+    <string name="trigger_required">Trigger is required</string>
+    <string name="trigger_contains_space">Trigger cannot contain spaces</string>
+    <string name="trigger_duplicate">This trigger already exists</string>
+    <string name="export_snippets">Export JSON</string>
+    <string name="import_snippets">Import JSON</string>
+    <string name="export_success">Snippets exported</string>
+    <string name="import_success">Snippets imported</string>
+    <string name="import_failed">Could not read import file</string>
+    <string name="restricted_settings_hint">If the service is grayed out in Settings, open App info → menu → Allow restricted settings, then try again.</string>
+    <string name="enabled">Enabled</string>
+    <string name="disabled">Disabled</string>
+    <string name="chars_count">%1$d characters</string>
+</resources>
